@@ -1,0 +1,7 @@
+theme = "ayu_evolve"
+
+[editor]
+line-number = "absolute"
+
+[editor.gutters]
+layout = ["diagnostics", "diff"]
